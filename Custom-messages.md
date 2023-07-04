@@ -2,7 +2,11 @@
 
 Customizing the messages is pretty simple.
 
-For the lite version head over to `config/autowhitelist/messages.json`
+# Lite
+For the lite version head over to `config/autowhitelist/messages.json`  
+To apply the changes run `/autowhitelist reload translations`
+
+# Full
 For the full version you need to create a datapack
 
 To create the datapack you must head to you world folder, than to `datapacks`
@@ -25,6 +29,9 @@ Now inside the `lang` folder you created create a new file called `en_us.json`
 On that file you will customize the mod messages.
 
 You DON'T need to include all translations, only the ones you want to change.
+
+You also will want to run `/datapack enable <your datapack>`
+If you have the datapack enabled make sure to run `/reload` to update the translations
 
 Here is the default file: [This file may not be up to date, check [here](https://github.com/Awakened-Redstone/AutoWhitelist/blob/dev/full/src/main/resources/data/autowhitelist/lang/en_us.json) for the latest version]
 ```json
