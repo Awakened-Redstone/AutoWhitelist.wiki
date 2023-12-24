@@ -9,7 +9,7 @@ To apply the changes run `/autowhitelist reload translations`
 # Full
 For the full version you need to create a datapack
 
-To create the datapack you must head to you world folder, than to `datapacks`
+To create the datapack you must head to you world folder, than to `datapacks`  
 There you create a folder with the name of your choice  
 Inside the folder create a `pack.mcmeta` file and an `autowhitelist` folder  
 On `pack.mcmeta` put the following:
